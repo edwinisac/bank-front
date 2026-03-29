@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #346739;
+  --font-stack: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-stack);
+}
