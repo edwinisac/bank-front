@@ -3,6 +3,8 @@ import Navbar from "../../components/Navbar";
 import Intro from "./Intro";
 import RecoveryPipeline from "./RecoveryPipeline";
 import OverdueLoans from "./OverdueLoanDashboard";
+import AlertsPanel from "./AlertsPanel";
+import AssignLoanDashboard from "./AssignLoanDashboard";
 
 export default function DashBoard() {
   return (
@@ -17,8 +19,8 @@ export default function DashBoard() {
         </div>
 
         <div className="dashboard-side">
-          <div className="card alerts-section">...</div>
-          <div className="card assign-section">...</div>
+          <div className="card alerts-section"><AlertsPanel/></div>
+          <div className="card assign-section"><AssignLoanDashboard/></div>
         </div>
       </div>
     </div>

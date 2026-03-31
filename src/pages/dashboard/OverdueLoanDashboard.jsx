@@ -1,7 +1,6 @@
 import "./overdueLoans.css";
 import { FaWhatsapp, FaSms, FaLink } from "react-icons/fa";
 import { HiDotsHorizontal } from "react-icons/hi";
-import { FaChevronDown } from "react-icons/fa6";
 
 export default function OverdueLoans() {
   const loans = [
@@ -56,35 +55,35 @@ export default function OverdueLoans() {
       selectable: true,
     },
     {
-        loanId: "Loan1535",
-        customerName: "Loan1535",
-        amountDue: "$2/0.000",
-        status: "Assign",
-        statusClass: "assign",
-        agent: "Assign",
-        avatar: "https://i.pravatar.cc/40?img=22",
-        selectable: true,
-      },
-      {
-        loanId: "Loan1535",
-        customerName: "Loan1535",
-        amountDue: "$2/0.000",
-        status: "Assign",
-        statusClass: "assign",
-        agent: "Assign",
-        avatar: "https://i.pravatar.cc/40?img=22",
-        selectable: true,
-      },
-      {
-        loanId: "Loan1535",
-        customerName: "Loan1535",
-        amountDue: "$2/0.000",
-        status: "Assign",
-        statusClass: "assign",
-        agent: "Assign",
-        avatar: "https://i.pravatar.cc/40?img=22",
-        selectable: true,
-      },
+      loanId: "Loan1535",
+      customerName: "Loan1535",
+      amountDue: "$2/0.000",
+      status: "Assign",
+      statusClass: "assign",
+      agent: "Assign",
+      avatar: "https://i.pravatar.cc/40?img=22",
+      selectable: true,
+    },
+    {
+      loanId: "Loan1535",
+      customerName: "Loan1535",
+      amountDue: "$2/0.000",
+      status: "Assign",
+      statusClass: "assign",
+      agent: "Assign",
+      avatar: "https://i.pravatar.cc/40?img=22",
+      selectable: true,
+    },
+    {
+      loanId: "Loan1535",
+      customerName: "Loan1535",
+      amountDue: "$2/0.000",
+      status: "Assign",
+      statusClass: "assign",
+      agent: "Assign",
+      avatar: "https://i.pravatar.cc/40?img=22",
+      selectable: true,
+    },
   ];
 
   return (
@@ -106,7 +105,7 @@ export default function OverdueLoans() {
               <th>Loan ID</th>
               <th>Customer Name</th>
               <th>Amount Due</th>
-              <th>Days Overdue</th>
+              <th>Stsatus</th>
               <th>Assigned Agent</th>
               <th>Actions</th>
             </tr>

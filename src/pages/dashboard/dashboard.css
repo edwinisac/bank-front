@@ -24,12 +24,15 @@
     border-radius: 16px;
     padding: 20px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
-    max-height: 50vh;
+    max-height: 60vh;
   }
 
 
   @media (max-width: 900px) {
     .dashboard-layout {
       grid-template-columns: 1fr;
+    }
+    .card{
+        max-width: 380px;
     }
   }
