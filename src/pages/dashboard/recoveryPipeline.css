@@ -1,0 +1,199 @@
+.recovery-pipeline {
+    width: 100%;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-sizing: border-box;
+  }
+  
+  .pipeline-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #155e75;
+  }
+  
+  .pipeline-subtitle {
+    margin: 8px 0 20px;
+    font-size: 1rem;
+    color: #94a3b8;
+  }
+  
+  .pipeline-wrapper {
+    width: 100%;
+  }
+  
+  .pipeline-steps {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+  }
+  
+  .pipeline-step {
+    flex: 1;
+    position: relative;
+    height: 56px;
+    background: #9ddfda;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: center;
+    padding: 0 16px;
+    box-sizing: border-box;
+    clip-path: polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%, 8% 50%);
+  }
+  
+  .pipeline-step:first-child {
+    clip-path: polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%);
+  }
+  
+  .pipeline-step.last {
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 100% 100%, 0 100%, 8% 50%);
+    border-top-right-radius: 12px;
+  }
+  
+  .pipeline-step.active {
+    background: #2a9d9f;
+  }
+  
+  .step-title {
+    display: inline-block;
+  }
+  
+  .step-count {
+    display: none;
+    font-weight: 700;
+  }
+  
+  .pipeline-counts {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    width: 100%;
+    background: #f3f7f8;
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+  }
+  
+  .pipeline-count-box {
+    padding: 18px 12px;
+    text-align: center;
+    border-right: 1px solid #e2e8f0;
+  }
+  
+  .pipeline-count-box:last-child {
+    border-right: none;
+  }
+  
+  .pipeline-count-box h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #1e293b;
+    font-weight: 700;
+  }
+  
+  .pipeline-count-box p {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    color: #64748b;
+  }
+  
+  /* Tablet and below */
+  @media (max-width: 900px) {
+    .recovery-pipeline {
+      padding: 20px;
+    }
+  
+    .pipeline-title {
+      font-size: 1.7rem;
+    }
+  
+    .pipeline-subtitle {
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+  
+    .pipeline-steps {
+      flex-direction: column;
+      gap: 10px;
+      background: transparent;
+      border-radius: 0;
+      overflow: visible;
+    }
+  
+    .pipeline-step,
+    .pipeline-step:first-child,
+    .pipeline-step.last {
+      clip-path: none;
+      border-radius: 10px;
+      height: auto;
+      min-height: 52px;
+      width: 100%;
+      justify-content: space-between;
+      padding: 14px 16px;
+      text-align: left;
+    }
+  
+    .step-count {
+      display: inline-block;
+    }
+  
+    .pipeline-counts {
+      display: none;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 600px) {
+    .recovery-pipeline {
+      padding: 16px;
+      border-radius: 12px;
+    }
+  
+    .pipeline-title {
+      font-size: 1.4rem;
+      line-height: 1.2;
+    }
+  
+    .pipeline-subtitle {
+      font-size: 0.88rem;
+      margin: 6px 0 14px;
+    }
+  
+    .pipeline-step {
+      font-size: 0.88rem;
+      padding: 12px 14px;
+    }
+  
+    .step-count {
+      font-size: 0.95rem;
+    }
+  }
+  
+  /* Very small phones */
+  @media (max-width: 400px) {
+    .recovery-pipeline {
+      padding: 12px;
+    }
+  
+    .pipeline-title {
+      font-size: 1.2rem;
+    }
+  
+    .pipeline-subtitle {
+      font-size: 0.8rem;
+    }
+  
+    .pipeline-step {
+      font-size: 0.8rem;
+      padding: 10px 12px;
+    }
+  
+    .step-count {
+      font-size: 0.9rem;
+    }
+  }

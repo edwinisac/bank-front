@@ -13,7 +13,7 @@
 /* LEFT PANEL */
 .login-left {
   flex: 1;
-  background: linear-gradient(135deg, #0f5c5c, #1c7a7a);
+  background: linear-gradient(135deg, var(--primary-color), #1c7a7a);
   color: white;
   display: flex;
   flex-direction: column;
