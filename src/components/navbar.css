@@ -1,186 +1,195 @@
-.navbar {
-  height: 70px;
-  width: 100%;
-  background: linear-gradient(
-    90deg,
-    var(--primary-color),
-    var(--secondary-color)
-  );
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 30px;
-  color: white;
-  position: relative;
-}
+    .navbar {
+      height: 70px;
+      width: 100%;
+      background: linear-gradient(
+        90deg,
+        var(--primary-color),
+        var(--secondary-color)
+      );
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 30px;
+      color: white;
+      position: fixed;
+    }
 
-/* LEFT */
-.nav-left {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  width: 50%;
-}
+    /* LEFT */
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      width: 50%;
+    }
 
-.logo {
-  font-size: 20px;
-  font-weight: bold;
-  background: rgba(255, 255, 255, 0.15);
-  padding: 8px 12px;
-  border-radius: 8px;
-}
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
 
-/* SEARCH */
-.search-box {
-  width: 50%;
-  position: relative;
-}
+    /* SEARCH */
+    .search-box {
+      width: 50%;
+      position: relative;
+    }
 
-.search-box input {
-  padding: 10px 35px 10px 15px;
-  border-radius: 10px;
-  border: none;
-  outline: none;
-  width: 100%;
-}
+    .search-box input {
+      padding: 10px 35px 10px 15px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      width: 100%;
+    }
 
-.search-icon {
-  position: absolute;
-  right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-}
+    .search-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
 
-/* RIGHT */
-.nav-right {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
+    /* RIGHT */
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
 
-/* LINKS */
-.nav-links {
-  list-style: none;
-  display: flex;
-  gap: 25px;
-}
+    /* LINKS */
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      padding: 0;
+      margin: 0;
+    }
+    
+    .nav-links li {
+      list-style: none;
+    }
+    
+    .nav-link {
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      font-size: 14px;
+      opacity: 0.85;
+      position: relative;
+      display: inline-block;
+      transition: 0.3s ease;
+    }
+    
+    .nav-link.active {
+      opacity: 1;
+      font-weight: 500;
+    }
+    
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: white;
+    }
+    /* PROFILE */
+    .profile img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+    }
+    /* PROFILE WRAPPER */
+    .profile {
+      position: relative;
+      cursor: pointer;
+    }
 
-.nav-links li {
-  cursor: pointer;
-  font-size: 14px;
-  opacity: 0.85;
-  position: relative;
-}
+    /* DROPDOWN */
+    .profile-dropdown {
+      position: absolute;
+      top: 50px;
+      right: 0;
+      width: 140px;
+      background: white;
+      color: #1f2d3d;
+      border-radius: 8px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      padding: 10px;
+      z-index: 100;
+    }
 
-.nav-links li.active {
-  opacity: 1;
-  font-weight: 500;
-}
-
-.nav-links li.active::after {
-  content: "";
-  position: absolute;
-  bottom: -8px;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: white;
-}
-
-/* PROFILE */
-.profile img {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-}
-/* PROFILE WRAPPER */
-.profile {
-  position: relative;
-  cursor: pointer;
-}
-
-/* DROPDOWN */
-.profile-dropdown {
-  position: absolute;
-  top: 50px;
-  right: 0;
-  width: 140px;
-  background: white;
-  color: #1f2d3d;
-  border-radius: 8px;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
-  padding: 10px;
-  z-index: 100;
-}
-
-/* BUTTON */
-.signout-btn {
-  width: 100%;
-  padding: 8px 10px;
-  border: none;
-  box-shadow:0px 5px 5px rgb(143, 90, 90);
-  background-color: white;
-  cursor: pointer;
-  color:red;
-  text-align: center;
-  font-size: 14px;
-  border-radius: 6px;
-  transition: background 0.3s ease;
-  
-}
+    /* BUTTON */
+    .signout-btn {
+      width: 100%;
+      padding: 8px 10px;
+      border: none;
+      box-shadow:0px 5px 5px rgb(143, 90, 90);
+      background-color: white;
+      cursor: pointer;
+      color:red;
+      text-align: center;
+      font-size: 14px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+      
+    }
 
 
-.signout-btn:hover {
-  box-shadow: 0px 5px 5px rgb(192, 75, 75);
-}
+    .signout-btn:hover {
+      box-shadow: 0px 5px 5px rgb(192, 75, 75);
+    }
 
-/* BURGER */
-.burger {
-  display: none;
-  font-size: 22px;
-  cursor: pointer;
-}
+    /* BURGER */
+    .burger {
+      display: none;
+      font-size: 22px;
+      cursor: pointer;
+    }
 
-/* MOBILE MENU */
-.mobile-menu {
-  position: absolute;
-  top: 70px;
-  right: 0;
-  width: 100%;
-  background: white;
-  color: #1f2d3d;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-  padding: 20px;
-}
+    /* MOBILE MENU */
+    .mobile-menu {
+      position: absolute;
+      top: 70px;
+      right: 0;
+      width: 100%;
+      background: white;
+      color: #1f2d3d;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+    }
 
-.mobile-menu ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
+    .mobile-menu ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
 
-.mobile-menu li {
-  cursor: pointer;
-  font-size: 16px;
-}
+    .mobile-menu li {
+      cursor: pointer;
+      font-size: 16px;
+    }
 
-@media (max-width: 768px) {
-  .search-box {
-    width: 100%;
-  }
-  .search-box input {
-    width: 100%;
-  }
+    @media (max-width: 768px) {
+      .search-box {
+        width: 100%;
+      }
+      .search-box input {
+        width: 100%;
+      }
 
-  .nav-links {
-    display: none;
-  }
+      .nav-links {
+        display: none;
+      }
 
-  .burger {
-    display: block;
-  }
-}
+      .burger {
+        display: block;
+      }
+    }
 
-@media (max-width: 500px) {
-}
+    @media (max-width: 500px) {
+    }

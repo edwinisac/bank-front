@@ -1,6 +1,6 @@
 import "./authpage.css";
-import illustration from "../assets/illustration.png";
-import sideImage from "../assets/side-image.png";
+import illustration from "../../assets/illustration.png";
+import sideImage from "../../assets/side-image.png";
 
 export default function Login() {
   return (

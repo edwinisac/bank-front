@@ -5,6 +5,7 @@ import avatar from "../assets/avatar.png";
 // icons
 
 import { FcSearch } from "react-icons/fc";
+import { NavLink } from "react-router-dom";
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
@@ -27,10 +28,38 @@ export default function Navbar() {
         {/* RIGHT (DESKTOP) */}
         <div className="nav-right">
           <ul className="nav-links">
-            <li className="active">Dashboard</li>
-            <li>Loans</li>
-            <li>Agents</li>
-            <li>Reports</li>
+            <li>
+              <NavLink
+                to="/"
+                className={({ isActive }) =>
+                  isActive ? "nav-link active" : "nav-link"
+                }
+              >
+                Dashboard
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink
+                to="/agents"
+                className={({ isActive }) =>
+                  isActive ? "nav-link active" : "nav-link"
+                }
+              >
+                Agents
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink
+                to="/reports"
+                className={({ isActive }) =>
+                  isActive ? "nav-link active" : "nav-link"
+                }
+              >
+                Reports
+              </NavLink>
+            </li>
           </ul>
 
           <div className="profile" onClick={() => setProfileOpen(!profileOpen)}>

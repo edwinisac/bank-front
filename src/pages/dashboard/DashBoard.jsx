@@ -9,7 +9,6 @@ import AssignLoanDashboard from "./AssignLoanDashboard";
 export default function DashBoard() {
   return (
     <div className="dashboard-container">
-      <Navbar />
       <Intro />
 
       <div className="dashboard-layout">
