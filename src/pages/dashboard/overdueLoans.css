@@ -192,7 +192,10 @@
   .icon-btn:hover {
     transform: translateY(-1px);
   }
-  
+  .icon-btn.edit:hover{
+    background: rgb(235, 226, 248);
+    color:rgb(146, 4, 241);
+  }
   .icon-btn.whatsapp:hover {
     background: #dff5e7;
     color: #1fa855;

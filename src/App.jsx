@@ -4,6 +4,8 @@ import AuthPage from "./pages/login/AuthPage";
 import DashBoard from "./pages/dashboard/DashBoard";
 import AgentsDisplay from "./pages/agents/AgentsDisplay";
 import MainLayout from "./Layout/MainLayout";
+import LoanCreateForm from "./pages/create-loan/LoanCreation";
+import EditLoan from "./pages/edit-loan/EditLoan";
 
 function App() {
   return (
@@ -12,6 +14,8 @@ function App() {
         <Route path="/" element={<MainLayout />}>
           <Route index element={<DashBoard />} />
           <Route path="/agents" element={<AgentsDisplay/>} />
+          <Route path="/create-loan" element={<LoanCreateForm/>}/>
+          <Route path="/edit-loan" element={<EditLoan/>}/>
         </Route>
         <Route path="/login" element={<AuthPage />} />x{" "}
       </Routes>

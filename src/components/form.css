@@ -1,0 +1,72 @@
+.loan-form-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 20px 40px;
+    background: #f4f7f9;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .loan-form {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .loan-form h2 {
+    margin-bottom: 20px;
+    color: #143f52;
+  }
+  
+  /* GRID */
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  /* INPUTS */
+  .loan-form input,
+  .loan-form select {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    outline: none;
+    font-size: 14px;
+  }
+  
+  .loan-form input:focus,
+  .loan-form select:focus {
+    border-color: #2ecc71;
+  }
+  
+  /* BUTTON */
+  .submit-btn ,.cancel-btn{
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #2ecc71, #27ae60);
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .cancel-btn{
+    background: linear-gradient(90deg, #e9391a, #f8714f);;
+  }
+  
+  .submit-btn,.cancel-btn:hover {
+    opacity: 0.9;
+  }
+
+  
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  }

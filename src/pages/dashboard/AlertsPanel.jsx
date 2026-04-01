@@ -14,7 +14,7 @@ export default function AlertsPanel() {
       id: 2,
       type: "warning",
       title: "2 agent followups overdue",
-      subtitle: "Loan 0o Loans",
+      subtitle: "",
       icon: "↗",
     },
     {

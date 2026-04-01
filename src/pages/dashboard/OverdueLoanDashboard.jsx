@@ -1,6 +1,8 @@
 import "./overdueLoans.css";
 import { FaWhatsapp, FaSms, FaLink } from "react-icons/fa";
-import { HiDotsHorizontal } from "react-icons/hi";
+import { LiaEdit } from "react-icons/lia";
+// import { HiDotsHorizontal } from "react-icons/hi";
+import { Link } from "react-router-dom";
 
 export default function OverdueLoans() {
   const loans = [
@@ -141,6 +143,11 @@ export default function OverdueLoans() {
                 <td>
                   {!loan.selectable && (
                     <div className="action-icons">
+                      <Link to="/edit-loan">
+                      <button className="icon-btn edit" aria-label="edit">
+                        <LiaEdit />
+                      </button>
+                      </Link>
                       <button
                         className="icon-btn whatsapp"
                         aria-label="WhatsApp"
@@ -163,7 +170,9 @@ export default function OverdueLoans() {
       </div>
 
       <div className="loan-button-wrap">
-        <button className="create-loan-btn">Create New Loan</button>
+        <Link to="/create-loan">
+          <button className="create-loan-btn">Create New Loan</button>
+        </Link>
       </div>
     </div>
   );
