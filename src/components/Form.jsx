@@ -13,7 +13,7 @@ export default function Form({update}) {
     tenure: "",
     interest: "",
     paidAmount: "",
-    agentId: "",
+    agentId: "assign",
     status: "Active",
   });
 
@@ -112,7 +112,7 @@ export default function Form({update}) {
             value={formData.agentId}
             onChange={handleChange}
           >
-            <option value="">--select Agent--</option>
+            <option value="assign">--select Agent--</option>
             <option value="AG001">AG001</option>
             <option value="AG002">AG002</option>
             <option value="AG003">AG003</option>
