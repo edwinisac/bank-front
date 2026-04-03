@@ -1,0 +1,21 @@
+{
+    "users":[
+        {
+            "id":"usr001",
+            "name":"user",
+            "mail":"user@123",
+            "password":"12@1",
+            "profileImage":"https://i.pravatar.cc/150"
+        },
+        {
+            "id":"usr002",
+            "name":"user2",
+            "mail":"user2@123",
+            "password":"12@2"
+
+        }
+    ]
+
+
+    
+}

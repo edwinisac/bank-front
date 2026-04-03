@@ -1,14 +1,28 @@
 import "./navbar.css";
 import { useState } from "react";
 import avatar from "../assets/avatar.png";
+import { useAuth } from "../context/AuthContext";
+
+import { NavLink, useNavigate } from "react-router-dom";
+
 
 // icons
 
 import { FcSearch } from "react-icons/fc";
-import { NavLink } from "react-router-dom";
+
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
+
+  const{currentUser,logOut}=useAuth();
+  const navigate=useNavigate();
+
+  const handleClick=()=>{
+    logOut();
+    navigate("/login");
+  }
+    
+  
 
   return (
     <>
@@ -63,11 +77,11 @@ export default function Navbar() {
           </ul>
 
           <div className="profile" onClick={() => setProfileOpen(!profileOpen)}>
-            <img src={avatar} alt="profile" />
+            <img src={currentUser?.profileImage || avatar} alt="profile" />
 
             {profileOpen && (
               <div className="profile-dropdown">
-                <button className="signout-btn">Log Out</button>
+                <button className="signout-btn" onClick={handleClick}>Log Out</button>
               </div>
             )}
           </div>
@@ -83,10 +97,10 @@ export default function Navbar() {
       {menuOpen && (
         <div className="mobile-menu">
           <ul>
-            <li>Dashboard</li>
-            <li>Loans</li>
-            <li>Agents</li>
-            {/* <li>Reports</li> */}
+            <li><NavLink to="/">Dashboard</NavLink></li>
+            {/* <li><NavLink to="/loans">Loans</NavLink></li> */}
+            <li><NavLink to="/agents">Agents</NavLink></li>
+            <li><NavLink to="/reports">Reports</NavLink></li>
           </ul>
         </div>
       )}

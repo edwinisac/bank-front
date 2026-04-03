@@ -1,8 +1,43 @@
 import "./authpage.css";
 import illustration from "../../assets/illustration.png";
 import sideImage from "../../assets/side-image.png";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { useAuth } from "../../context/AuthContext";
 
-export default function Login() {
+export default function Login({users}) {
+
+
+const{currentUser,login}=useAuth();
+
+const[userName,setUserName]=useState("");
+const[password,setPassword]=useState("");
+
+
+const navigate=useNavigate()
+
+
+const handleChange=(e)=>{
+  e.target.type==="text"?setUserName(e.target.value):setPassword(e.target.value);
+}
+
+const handleSubmit=(e)=>{
+ e.preventDefault();
+//  mock validation
+ const foundUser=users.find((user)=>user.mail===userName && user.password===password);
+//  
+ if(foundUser){
+  navigate("/");
+  login(foundUser);
+
+ }
+
+}
+
+
+
+
+
   return (
     <div className="login-container">
 
@@ -39,9 +74,9 @@ export default function Login() {
           <h2>Welcome Back</h2>
           <p className="subtitle">Login to continue</p>
 
-          <form className="login-form">
-            <input type="text" placeholder="Email / Employee ID" required />
-            <input type="password" placeholder="Password" required />
+          <form className="login-form"  onSubmit={(e)=>handleSubmit(e)}> 
+            <input type="text" placeholder="Email / Employee ID" required  onChange={(e)=>handleChange(e)}/>
+            <input type="password" placeholder="Password" required onChange={(e)=>handleChange(e)} />
 
             <div className="login-options">
               <span></span>
