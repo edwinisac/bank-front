@@ -32,8 +32,8 @@ function App() {
         <Route path="/" element={<MainLayout />}>
           <Route element={<Protection />}>
             <Route index element={<DashBoard />} />
-            <Route path="/agents" element={<AgentsDisplay />} />
-            <Route path="/reports" element={<ReportDisplay />} />
+            <Route path="agents" element={<AgentsDisplay />} />
+            <Route path="reports" element={<ReportDisplay />} />
           </Route>
         </Route>
         <Route path="/login" element={<AuthPage users={users} />} />
