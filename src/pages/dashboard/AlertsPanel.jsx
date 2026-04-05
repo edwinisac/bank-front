@@ -48,7 +48,6 @@ export default function AlertsPanel() {
         ))}
       </div>
 
-      <button className="assign-now-btn">Assign Now</button>
     </div>
   );
 }

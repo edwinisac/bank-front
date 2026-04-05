@@ -1,21 +1,45 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
-
+import { useEffect, useState } from "react";
 import "./form.css";
 
-export default function Form({update}) {
-  const [formData, setFormData] = useState({
-    loanId: "",
-    loanType: "",
-    customerName: "",
-    customerPhone: "",
-    amount: "",
-    tenure: "",
-    interest: "",
-    paidAmount: "",
-    agentId: "assign",
-    status: "Active",
-  });
+const emptyFormData = {
+  loanId: "",
+  loanType: "",
+  customerName: "",
+  customerPhone: "",
+  amount: "",
+  tenure: "",
+  interest: "",
+  paidAmount: "",
+  agentId: "assign",
+  status: "Active",
+};
+
+export default function Form({ update, initialData, onClose }) {
+  const [formData, setFormData] = useState(emptyFormData);
+
+  useEffect(() => {
+    if (update && initialData) {
+      setFormData({
+        loanId: initialData.loanId || "",
+        loanType: initialData.loanType || "",
+        customerName: initialData.customerName || "",
+        customerPhone: initialData.customerPhone || "",
+        amount: initialData.amount || "",
+        tenure: initialData.tenure || "",
+        interest: initialData.interest || "",
+        paidAmount: initialData.paidAmount || "",
+        agentId: initialData.agentId || "assign",
+        status:
+          initialData.status === "Critical" ||
+          initialData.status === "Pending" ||
+          initialData.status === "Under negotiation"
+            ? "Overdue"
+            : initialData.status || "Active",
+      });
+    } else {
+      setFormData(emptyFormData);
+    }
+  }, [update, initialData]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -29,15 +53,34 @@ export default function Form({update}) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    Object.values(formData).some((value) => value === "")
-      ? alert("please fill all the fields")
-      : console.log("success");
+    const hasEmptyField = Object.values(formData).some(
+      (value) => value === "" || value === "assign"
+    );
+
+    if (hasEmptyField) {
+      alert("Please fill all the fields");
+      return;
+    }
+
+    if (update) {
+      console.log("Updated loan:", formData);
+      alert("Loan updated successfully");
+    } else {
+      console.log("Created loan:", formData);
+      alert("Loan created successfully");
+    }
+
+    onClose();
+  };
+
+  const handleCancel = () => {
+    onClose();
   };
 
   return (
     <div className="loan-form-container">
       <form className="loan-form" onSubmit={handleSubmit}>
-        <h2>{update?"Update":"Create"} Loan</h2>
+        <h2>{update ? "Update" : "Create"} Loan</h2>
 
         <div className="form-grid">
           <input
@@ -68,7 +111,7 @@ export default function Form({update}) {
           />
 
           <input
-            type="number"
+            type="tel"
             name="customerPhone"
             placeholder="Customer Phone"
             value={formData.customerPhone}
@@ -124,14 +167,16 @@ export default function Form({update}) {
             <option value="Overdue">Overdue</option>
           </select>
         </div>
-        <button type="submit" className="submit-btn">
-          {update?"Update Loan":"Create Loan"}
-        </button>
-        <Link to="/">
-          <button type="reset" className="cancel-btn">
+
+        <div className="form-actions">
+          <button type="submit" className="submit-btn">
+            {update ? "Update Loan" : "Create Loan"}
+          </button>
+
+          <button type="button" className="cancel-btn" onClick={handleCancel}>
             Cancel
           </button>
-        </Link>
+        </div>
       </form>
     </div>
   );

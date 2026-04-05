@@ -1,0 +1,46 @@
+.overdue-collection {
+    width: 100%;
+  }
+  
+  .overdue-collection-header {
+    margin-bottom: 16px;
+  }
+  
+  .overdue-collection-title {
+    margin: 0;
+    font-size: 1.45rem;
+    color: #143f52;
+    font-weight: 700;
+  }
+  
+  .overdue-collection-subtitle {
+    margin: 6px 0 0;
+    color: #73848f;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .overdue-collection-chart {
+    width: 100%;
+    height: 320px;
+  }
+  
+  @media (max-width: 768px) {
+    .overdue-collection-title {
+      font-size: 1.25rem;
+    }
+  
+    .overdue-collection-subtitle {
+      font-size: 13px;
+    }
+  
+    .overdue-collection-chart {
+      height: 250px;
+    }
+  }
+  
+  @media (max-width: 560px) {
+    .overdue-collection-chart {
+      height: 200px;
+    }
+  }

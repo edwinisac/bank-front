@@ -1,0 +1,145 @@
+.loan-details-container {
+    padding: 28px;
+  }
+  
+  .loan-details-header {
+    margin-bottom: 24px;
+  }
+  
+  .loan-details-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #143f52;
+  }
+  
+  .loan-details-subtitle {
+    margin-top: 6px;
+    font-size: 0.98rem;
+    color: #6b7280;
+  }
+  
+  .loan-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  
+  .detail-card {
+    background: #f8fafc;
+    border: 1px solid #e5edf4;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .detail-label {
+    font-size: 0.86rem;
+    color: #6b7280;
+  }
+  
+  .detail-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #143f52;
+  }
+  
+  .payment-history-section {
+    margin-top: 10px;
+  }
+  
+  .payment-history-title {
+    margin: 0 0 16px;
+    font-size: 1.25rem;
+    color: #143f52;
+  }
+  
+  .payment-history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e5edf4;
+    border-radius: 16px;
+  }
+  
+  .payment-history-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+  }
+  
+  .payment-history-table th,
+  .payment-history-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #edf2f7;
+  }
+  
+  .payment-history-table th {
+    background: #f8fafc;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #143f52;
+  }
+  
+  .payment-history-table td {
+    font-size: 0.94rem;
+    color: #334155;
+  }
+  
+  .payment-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 74px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+  
+  .payment-status.paid {
+    background: #dcfce7;
+    color: #15803d;
+  }
+  
+  .payment-status.partial {
+    background: #fef3c7;
+    color: #b45309;
+  }
+  
+  .payment-status.missed {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  .clickable-row {
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .clickable-row:hover {
+    background: #f8fbfd;
+  }
+  
+  @media (max-width: 992px) {
+    .loan-details-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .loan-details-container {
+      padding: 18px;
+    }
+  
+    .loan-details-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .loan-details-title {
+      font-size: 1.5rem;
+    }
+  }

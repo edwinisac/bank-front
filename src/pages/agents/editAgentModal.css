@@ -1,0 +1,119 @@
+.edit-agent-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+  }
+  
+  .edit-agent-modal {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.16);
+  }
+  
+  .edit-agent-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f9;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  .edit-agent-modal h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #143f52;
+  }
+  
+  .edit-agent-subtitle {
+    margin: 8px 0 22px;
+    color: #64748b;
+    font-size: 0.95rem;
+  }
+  
+  .edit-agent-form {
+    width: 100%;
+  }
+  
+  .edit-agent-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .edit-agent-grid input,
+  .edit-agent-grid select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dbe4ee;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .edit-agent-grid input:focus,
+  .edit-agent-grid select:focus {
+    border-color: #4f8154;
+  }
+  
+  .edit-agent-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+  }
+  
+  .save-agent-btn,
+  .cancel-agent-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .save-agent-btn {
+    background: linear-gradient(90deg, #2f5d37, #4f8154);
+    color: white;
+  }
+  
+  .cancel-agent-btn {
+    background: #e5e7eb;
+    color: #111827;
+  }
+  
+  @media (max-width: 640px) {
+    .edit-agent-modal {
+      padding: 20px;
+      border-radius: 18px;
+    }
+  
+    .edit-agent-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .edit-agent-actions {
+      flex-direction: column;
+    }
+  
+    .save-agent-btn,
+    .cancel-agent-btn {
+      width: 100%;
+    }
+  }

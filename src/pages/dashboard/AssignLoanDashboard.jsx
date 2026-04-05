@@ -81,10 +81,9 @@ export default function AssignLoanDashboard() {
   const [agentOpen, setAgentOpen] = useState(false);
 
   const handleAssign = () => {
-    console.log("Assigned:", {
-      loanId,
-      agentName,
-    });
+    alert("Loan Assigned");
+    setLoanId("");
+    setAgentName("");
   };
 
   return (

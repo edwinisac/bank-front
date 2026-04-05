@@ -1,0 +1,126 @@
+.transactions-report {
+    width: 100%;
+  }
+  
+  .transactions-report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  
+  .transactions-report-title {
+    margin: 0;
+    font-size: 1.45rem;
+    color: #143f52;
+    font-weight: 700;
+  }
+  
+  .transactions-report-subtitle {
+    margin: 6px 0 0;
+    color: #73848f;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .transactions-export-btn {
+    border: none;
+    background: linear-gradient(90deg, #2f5d37, #4f8154);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  
+  .transactions-table-shell {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e9efeb;
+    border-radius: 16px;
+    background: #ffffff;
+  }
+  
+  .transactions-table {
+    width: 100%;
+    min-width: 920px;
+    border-collapse: collapse;
+  }
+  
+  .transactions-table th,
+  .transactions-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #edf2ef;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  
+  .transactions-table th {
+    background: #f8faf9;
+    color: #143f52;
+    font-weight: 700;
+  }
+  
+  .transactions-table td {
+    color: #425466;
+  }
+  
+  .transactions-table tbody tr:hover {
+    background: #f9fcfa;
+  }
+  
+  .amount-cell {
+    font-weight: 700;
+    color: #1c5b2d;
+  }
+  
+  .txn-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 74px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .txn-status.success {
+    background: #dcfce7;
+    color: #15803d;
+  }
+  
+  .txn-status.pending {
+    background: #fef3c7;
+    color: #b45309;
+  }
+  
+  .txn-status.failed {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  @media (max-width: 768px) {
+    .transactions-report-title {
+      font-size: 1.25rem;
+    }
+  
+    .transactions-report-subtitle {
+      font-size: 13px;
+    }
+  
+    .transactions-export-btn {
+      width: 100%;
+    }
+  
+    .transactions-table th,
+    .transactions-table td {
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+  }

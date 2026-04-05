@@ -1,0 +1,46 @@
+.agents-performance {
+    width: 100%;
+  }
+  
+  .agents-performance-header {
+    margin-bottom: 16px;
+  }
+  
+  .agents-performance-title {
+    margin: 0;
+    font-size: 1.45rem;
+    color: #143f52;
+    font-weight: 700;
+  }
+  
+  .agents-performance-subtitle {
+    margin: 6px 0 0;
+    color: #73848f;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .agents-performance-chart {
+    width: 100%;
+    height: 320px;
+  }
+  
+  @media (max-width: 768px) {
+    .agents-performance-title {
+      font-size: 1.25rem;
+    }
+  
+    .agents-performance-subtitle {
+      font-size: 13px;
+    }
+  
+    .agents-performance-chart {
+      height: 250px;
+    }
+  }
+  
+  @media (max-width: 560px) {
+    .agents-performance-chart {
+      height: 200px;
+    }
+  }
