@@ -5,10 +5,15 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 
-export default function Login({users}) {
+export default function Login() {
 
 
-const{currentUser,login}=useAuth();
+  const users=[{
+    email:"user",
+    password:"123"
+  }]
+
+const{login}=useAuth();
 
 const[userName,setUserName]=useState("");
 const[password,setPassword]=useState("");
@@ -24,12 +29,15 @@ const handleChange=(e)=>{
 const handleSubmit=(e)=>{
  e.preventDefault();
 //  mock validation
- const foundUser=users.find((user)=>user.mail===userName && user.password===password);
+ const foundUser=users.find((user)=>user.email===userName && user.password===password);
 //  
  if(foundUser){
   navigate("/");
   login(foundUser);
 
+ }
+ else{
+  alert("invalid credentials");
  }
 
 }
