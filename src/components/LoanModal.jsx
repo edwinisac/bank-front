@@ -10,14 +10,9 @@ export default function LoanModal({ children, onClose }) {
   return (
     <div className="loan-modal-overlay" onClick={handleOverlayClick}>
       <div className="loan-modal-content">
-        <button
-          className="loan-modal-close-btn"
-          onClick={onClose}
-          aria-label="Close modal"
-        >
+        <button className="loan-modal-close-btn" onClick={onClose}>
           ×
         </button>
-
         {children}
       </div>
     </div>

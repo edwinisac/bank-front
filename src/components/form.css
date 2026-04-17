@@ -1,72 +1,179 @@
 .loan-form-container {
-    width: 100%;
-    min-height: 100vh;
-    padding: 100px 20px 40px;
-    background: #f4f7f9;
-    display: flex;
-    justify-content: center;
-  }
-  
-  .loan-form {
-    width: 100%;
-    max-width: 800px;
-    background: white;
-    padding: 30px;
-    border-radius: 16px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-  }
-  
-  .loan-form h2 {
-    margin-bottom: 20px;
-    color: #143f52;
-  }
-  
-  /* GRID */
-  .form-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-  }
-  
-  /* INPUTS */
-  .loan-form input,
-  .loan-form select {
-    padding: 10px 12px;
-    border-radius: 8px;
-    border: 1px solid #dcdcdc;
-    outline: none;
-    font-size: 14px;
-  }
-  
-  .loan-form input:focus,
-  .loan-form select:focus {
-    border-color: #2ecc71;
-  }
-  
-  /* BUTTON */
-  .submit-btn ,.cancel-btn{
-    margin-top: 20px;
-    width: 100%;
-    padding: 12px;
-    background: linear-gradient(90deg, #2ecc71, #27ae60);
-    border: none;
-    color: white;
-    font-size: 16px;
-    border-radius: 10px;
-    cursor: pointer;
-  }
-  .cancel-btn{
-    background: linear-gradient(90deg, #e9391a, #f8714f);;
-  }
-  
-  .submit-btn,.cancel-btn:hover {
-    opacity: 0.9;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+}
+
+.loan-form-header {
+  padding: 30px 32px 18px;
+  border-bottom: 1px solid #e6edf2;
+  background: linear-gradient(135deg, #f8fbfd, #eef5f8);
+  border-radius: 22px 22px 0 0;
+}
+
+.form-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(20, 63, 82, 0.08);
+  color: #143f52;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.loan-form-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #143f52;
+  letter-spacing: -0.02em;
+}
+
+.form-subtitle {
+  margin: 10px 0 0;
+  color: #6a7b86;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  max-width: 640px;
+}
+
+.loan-form {
+  padding: 26px 32px 32px;
+  background: #ffffff;
+  border-radius: 0 0 22px 22px;
+}
+
+.form-section + .form-section {
+  margin-top: 28px;
+}
+
+.section-title {
+  margin: 0 0 16px;
+  color: #143f52;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #4c5d68;
+}
+
+.loan-form input,
+.loan-form select {
+  height: 52px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid #d9e5eb;
+  background: #f9fcfd;
+  outline: none;
+  font-size: 0.96rem;
+  color: #1e293b;
+  transition: all 0.22s ease;
+}
+
+.loan-form input::placeholder {
+  color: #94a3b8;
+}
+
+.loan-form input:focus,
+.loan-form select:focus {
+  border-color: #1f7f87;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(31, 127, 135, 0.10);
+}
+
+.form-error {
+  margin-top: 22px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #fff2f0;
+  border: 1px solid #ffd5cf;
+  color: #c2410c;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.form-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.submit-btn,
+.cancel-btn {
+  flex: 1;
+  height: 52px;
+  border: none;
+  border-radius: 14px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #143f52, #1f7f87);
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(20, 63, 82, 0.18);
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 28px rgba(20, 63, 82, 0.22);
+}
+
+.cancel-btn {
+  background: #f3f7f9;
+  color: #143f52;
+  border: 1px solid #dce7ed;
+}
+
+.cancel-btn:hover {
+  background: #e9f1f5;
+}
+
+@media (max-width: 768px) {
+  .loan-form-header {
+    padding: 24px 20px 16px;
   }
 
-  
-  /* RESPONSIVE */
-  @media (max-width: 600px) {
-    .form-grid {
-      grid-template-columns: 1fr;
-    }
+  .loan-form {
+    padding: 22px 20px 24px;
   }
+
+  .loan-form-header h2 {
+    font-size: 1.45rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .submit-btn,
+  .cancel-btn,
+  .loan-form input,
+  .loan-form select {
+    height: 50px;
+  }
+}

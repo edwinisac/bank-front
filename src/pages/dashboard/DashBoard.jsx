@@ -17,6 +17,22 @@ export default function DashBoard() {
   const [isDetailsModalOpen, setIsDetailsModalOpen] = useState(false);
   const [detailsLoan, setDetailsLoan] = useState(null);
 
+  const [toastMessage, setToastMessage] = useState("");
+  const [showToast, setShowToast] = useState(false);
+
+  const triggerToast = (message) => {
+    setToastMessage(message);
+    setShowToast(false);
+  
+    setTimeout(() => {
+      setShowToast(true);
+    }, 10);
+  
+    setTimeout(() => {
+      setShowToast(false);
+    }, 2200);
+  };
+
   const handleCreateLoan = () => {
     setModalMode("create");
     setSelectedLoan(null);
@@ -80,15 +96,24 @@ export default function DashBoard() {
             update={modalMode === "edit"}
             initialData={selectedLoan}
             onClose={handleCloseLoanModal}
+            showToast={triggerToast}
           />
         </LoanModal>
       )}
 
       {isDetailsModalOpen && (
         <LoanModal onClose={handleCloseDetailsModal}>
-          <LoanDetailsModal loan={detailsLoan} onClose={handleCloseDetailsModal} />
+          <LoanDetailsModal
+            loan={detailsLoan}
+            onClose={handleCloseDetailsModal}
+          />
         </LoanModal>
       )}
+
+      <div className={`dashboard-toast ${showToast ? "show" : ""}`}>
+        <div className="dashboard-toast-icon">✓</div>
+        <div className="dashboard-toast-text">{toastMessage}</div>
+      </div>
     </div>
   );
 }
